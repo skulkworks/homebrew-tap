@@ -1,6 +1,6 @@
 cask "triage" do
-  version "1.0.0,3" # marketing,build for the build-stamped DMG URL below
-  sha256 "458b834d5ccc83a10e41e4700e77844394fcf515ef4b8114ef0cca603794bdba" # set by the first release
+  version "1.0.1,4" # marketing,build for the build-stamped DMG URL below
+  sha256 "d9f551c26adc0a39869590d18aa0db651316fb6c6d31504353d5514c1e9b3339" # set by the first release
 
   url "https://updates.skulkworks.dev/triage/Triage-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Triage"
