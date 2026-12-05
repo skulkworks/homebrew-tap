@@ -1,6 +1,6 @@
 cask "triage" do
-  version "1.0.1,4" # marketing,build for the build-stamped DMG URL below
-  sha256 "d9f551c26adc0a39869590d18aa0db651316fb6c6d31504353d5514c1e9b3339" # set by the first release
+  version "1.0.2,5" # marketing,build for the build-stamped DMG URL below
+  sha256 "63defd5825b28c4ac756540b7b228f7d18a0de87a911aeaa0e22a48eac9094a6" # set by the first release
 
   url "https://updates.skulkworks.dev/triage/Triage-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Triage"
@@ -15,6 +15,7 @@ cask "triage" do
   depends_on macos: :tahoe
 
   app "Triage.app"
+  binary "#{appdir}/Triage.app/Contents/MacOS/Triage", target: "triage"
 
   uninstall quit: "dev.skulkworks.triage"
 
