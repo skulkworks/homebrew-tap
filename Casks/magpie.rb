@@ -1,6 +1,6 @@
 cask "magpie" do
-  version "2.3.12,37" # marketing,build — build-stamped DMG URL below
-  sha256 "d244c916d3e90db2fe2645ef663b12f3538cd1f9a57ec413f482b0bfcd8de752"
+  version "2.4.0,38" # marketing,build — build-stamped DMG URL below
+  sha256 "3dc78e899ea712bb2f0499c4f32741a06bf1cf7631b949cd7f36a72247c20479"
 
   url "https://updates.skulkworks.dev/magpie/Magpie-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Magpie"
