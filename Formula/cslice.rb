@@ -5,8 +5,14 @@ class Cslice < Formula
   license "MIT"
 
   on_macos do
-    url "https://updates.skulkworks.dev/chronoslice/cslice/0.1.0/cslice-0.1.0-macos-universal.tar.gz"
-    sha256 "158e3caeec7679490956a8d627ce73111d79f327705a7c6200489bbf60518b27"
+    on_arm do
+      url "https://updates.skulkworks.dev/chronoslice/cslice/0.1.0/cslice-0.1.0-macos-universal.tar.gz"
+      sha256 "158e3caeec7679490956a8d627ce73111d79f327705a7c6200489bbf60518b27"
+    end
+    on_intel do
+      url "https://updates.skulkworks.dev/chronoslice/cslice/0.1.0/cslice-0.1.0-macos-universal.tar.gz"
+      sha256 "158e3caeec7679490956a8d627ce73111d79f327705a7c6200489bbf60518b27"
+    end
   end
 
   on_linux do
