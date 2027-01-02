@@ -1,6 +1,6 @@
 cask "foxsay" do
-  version "2.3.0,17" # marketing,build for the build-stamped DMG URL below
-  sha256 "633f232771445459860e48b55163126f7042d3c61e782e04df937bf03d948249"
+  version "2.3.1,18" # marketing,build for the build-stamped DMG URL below
+  sha256 "6f4dae5d1233857ac840585778589c666c418ea24a0b57a00376d3a5ce934c5b"
 
   url "https://updates.skulkworks.dev/foxsay/FoxSay-#{version.csv.first}-#{version.csv.second}.dmg"
   name "FoxSay"
